@@ -1,0 +1,50 @@
+/* ReelIQ — Industrial/terminal aesthetic with sharp neon accents */
+:root {
+  --bg:        #0a0a0b;
+  --bg-card:   #111114;
+  --bg-input:  #161619;
+  --border:    #2a2a30;
+  --border-hi: #3d3d48;
+  --text:      #e8e8f0;
+  --text-dim:  #6b6b80;
+  --text-mute: #3a3a4a;
+  --accent:    #7cffd4;   /* electric mint */
+  --accent2:   #ff6b6b;   /* coral for Video B */
+  --accent-a:  #5eead4;
+  --accent-b:  #fb923c;
+  --mono:      'DM Mono', monospace;
+  --sans:      'DM Sans', sans-serif;
+  --display:   'Syne', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-hi); border-radius: 2px; }
+
+button {
+  font-family: var(--sans);
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+input, textarea {
+  font-family: var(--sans);
+  outline: none;
+  border: none;
+}
+
+a { color: inherit; text-decoration: none; }

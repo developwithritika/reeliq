@@ -1,0 +1,32 @@
+# Suggested commit sequence — paste these as you build
+# (each commit should have actual code changes, not just the message)
+
+git init
+git add .
+git commit -m "init: project scaffold — FastAPI backend, React/Vite frontend"
+
+git commit -m "feat(ingest): youtube_service — yt-dlp metadata + youtube-transcript-api"
+
+git commit -m "feat(ingest): instagram_service — instaloader metadata + whisper transcription"
+
+git commit -m "feat(vector): chunk + embed transcripts into ChromaDB, tag by video_id"
+
+git commit -m "feat(rag): LangGraph retrieve→stream_answer pipeline with SSE"
+
+git commit -m "feat(api): ingest + chat/stream + videos routes wired up"
+
+git commit -m "feat(frontend): IngestForm — URL inputs, loading states, error handling"
+
+git commit -m "feat(frontend): VideoCard — metadata, stats grid, engagement rate hero"
+
+git commit -m "feat(frontend): ChatPanel — SSE streaming, source citations, suggestions"
+
+git commit -m "feat(frontend): App layout — side-by-side videos + chat panel"
+
+git commit -m "chore: Dockerfile + docker-compose for one-command local run"
+
+git commit -m "docs: README with architecture, cost model, scale notes"
+
+git commit -m "fix(rag): handle missing sources gracefully; add chunk_index to citations"
+
+git commit -m "perf: parallel ingest with asyncio.gather — cuts wall time ~50%"
